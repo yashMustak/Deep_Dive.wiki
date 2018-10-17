@@ -6,7 +6,7 @@ C++ is an extension to the C language (not completely derive whole properties of
 First, let's eradicate the confusion that C++ and C have only syntactical differences. Taking most of the differences one by one.
 
 ### 1. sizeof()
-* In C sizeof('a') equals sizeof(int), while in C++ it equals sizeof(char).
+* In C, sizeof('a') equals sizeof(int), while in C++ it equals sizeof(char).
 * Since C++ focuses more on user defined data types i.e. classes and structures, we can find some differences in C and C++
 ```
 int x[10];
