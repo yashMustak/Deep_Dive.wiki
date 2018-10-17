@@ -8,17 +8,19 @@ First, let's eradicate the confusion that C++ and C have only syntactical differ
 ### 1. sizeof()
 * In C sizeof('a') equals sizeof(int), while in C++ it equals sizeof(char).
 * Since C++ focuses more on user defined data types i.e. classes and structures, we can find some differences in C and C++
-```mark
+```
 int x[10];
 void fun(){
   struct x {int a;};
   printf("%d", sizeof(x));
-}mark
+}
+```
 This gives output as 40 in C compiler(64 bit).
-```mark
+```
 int x[10];
 void fun(){
   struct x {int a;};
   cout<<sizeof(x));
-}mark
+}
+```
 This gives output as 4 in C++ compiler(64 bit).
