@@ -2,7 +2,7 @@
 
 ### Topics covered
 ```
-1. [C++](home/cpp/README.md)
+1. [C++](CPP)
 3. JavaScript
 2. Python
 ```
