@@ -1,0 +1,2 @@
+# CPP ~~Introduction~~
+C++ is an extension to the C language (not completely derive whole properties of c). C++ is a general-purpose programming language. Beyond C, C++ provides classes, inline functions, operator overloading, function name overloading, constant types, references, free store management operators, function argument checking, type conversions, and templates.
