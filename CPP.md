@@ -13,12 +13,12 @@ int x[10];
 void fun(){
   struct x {int a;};
   printf("%d", sizeof(x));
-}```
+}mark
 This gives output as 40 in C compiler(64 bit).
 ```mark
 int x[10];
 void fun(){
   struct x {int a;};
   cout<<sizeof(x));
-}```
+}mark
 This gives output as 4 in C++ compiler(64 bit).
